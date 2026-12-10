@@ -24,6 +24,9 @@ classifiers = [
   "Topic :: Scientific/Engineering",
 ]
 
+[tool.hatch.version]
+path = "othpc/__init__.py"
+
 [tool.hatch.build.targets.wheel]
 packages = ["othpc"]
 
