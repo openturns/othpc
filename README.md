@@ -100,7 +100,7 @@ Elias Fekhari, Joseph Muré, Julien Schueller, Michaël Baudin, Pascal Borel.
 ## Build and publish wheel on PyPI
 
 1. Add a new entry at the top of `ChangeLog`.
-2. Bump version in both `pyproject.toml` (`project.version`) and `othpc/__init__.py` (`__version__`).
+2. Bump `__version__` in `othpc/__init__.py`
 3. Build and upload:
 
 ```bash

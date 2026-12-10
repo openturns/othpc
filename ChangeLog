@@ -1,3 +1,8 @@
+= 0.2 release (2026-12-10)
+
+ * New class DistributedMPIFunction: one SLURM job per evaluation for MPI-parallel callables
+ * Renamed SubmitFunction to DistributedFunction
+
 = 0.1 release (2025-10-20)
 
  * First release
