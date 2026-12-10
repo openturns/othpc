@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "othpc"
-version = "0.1"
+dynamic = ["version"]
 description = "Simplifies the evaluation of numerical simulation models on high performance computing facilities"
 readme = "README.md"
 dependencies = ["submitit>=1.5.4", "openturns", "tqdm", "pandas", "packaging"]
