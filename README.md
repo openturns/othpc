@@ -110,4 +110,6 @@ python -m hatchling build
 twine upload dist/*
 ```
 
-For conda, version bump should be automatically picked up by the bot, but if automatic update fails create a PR from a branch on a fork: https://github.com/conda-forge/othpc-feedstock
+In conda-forge (https://github.com/conda-forge/othpc-feedstock) the version bumps should be automatically picked up by the bot eventually,
+but you can force it with a `@conda-forge-admin, please update version` bot command entered as title of a new issue,
+and if the automatic update fails then a PR from a fork of the feedstock repo can be opened to manually update the recipe. 
